@@ -2,12 +2,9 @@
  "payload": {
   "version": 1,
   "product": "qh.music.visualizer",
+  "type": "revoke",
   "machine": "C266-4367-D589-D824-CC75-4922-6CF9-163B",
-  "customer": "NV Anh Tâm 3",
-  "plan": "1m",
-  "issued": 1793947993,
-  "expires": 1796539993,
-  "id": "1f9bc092-495c-4876-8620-a5a8e09571cd"
+  "issued": 1796097816
  },
- "signature": "oha/3buXZvAVjZgVcuglFhp7fQqsjf2JMulTsCWCx6F+bbWHMCvZ4IHjZ//z5GgTvqixkvmI8ppSmC2yzk8HDg=="
+ "signature": "G4sF7qpYHZgEcejdZPEFOwf8Gzli9pcZgsdPiEsVH+xvhdR7DzixJayoXNxyUk9tmbIQfxNOCaHgvmPv03BtDw=="
 }
