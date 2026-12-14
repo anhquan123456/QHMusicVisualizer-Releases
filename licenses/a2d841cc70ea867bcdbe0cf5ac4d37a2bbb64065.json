@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "qh.music.visualizer",
+  "machine": "32A0-EC97-BCC1-12DA-BE46-69B2-27A5-60D8",
+  "customer": "manh",
+  "plan": "3d",
+  "issued": 1797264280,
+  "expires": 1797523480,
+  "id": "3e22d9d7-79c9-4309-93e3-a6d9118fa275"
+ },
+ "signature": "HFF8LS14+g7BSStZxs+zSXUEqSodja0kU9fWztQub7hgekHT85ugmPR7bQuXO2rlF/TJq/M/g+05DF8/qV1lBg=="
+}
