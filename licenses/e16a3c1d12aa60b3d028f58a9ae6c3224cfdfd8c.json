@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "qh.music.visualizer",
+  "machine": "2BFA-F291-959A-EA87-AD01-3BF6-37C5-C91E",
+  "customer": "Hoàng Văn Cường",
+  "plan": "1m",
+  "issued": 1797757282,
+  "expires": 1800435682,
+  "id": "45374ad6-6b0d-4a0d-a92a-873c8e52e654"
+ },
+ "signature": "QbKs4yMT7+NUOqEc3YagSfjNTo7/vg2bcJMuWLcudS/k/5Z+iGh4XS3jVc+NpTfkbIm1ukznD0hElhewRcFSAw=="
+}
