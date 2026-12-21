@@ -1,0 +1,13 @@
+{
+ "payload": {
+  "version": 1,
+  "product": "qh.music.visualizer",
+  "machine": "79B2-2367-D02B-F10D-512A-D35B-9021-39EF",
+  "customer": "79B2-2367-D02B-F10D-512A-D35B-9021-39EF",
+  "plan": "1m",
+  "issued": 1797846451,
+  "expires": 1800524851,
+  "id": "32fc2f53-0375-4d92-9ad3-67f4ddf78143"
+ },
+ "signature": "kZ/Vyi4184wpwxtf/uQHXA3ZGjkPbEKbwCELaXkOsJrDOt/wBZ3dD2DO2dgICmUl9KXKGWacKpYmLoRz85wLDw=="
+}
