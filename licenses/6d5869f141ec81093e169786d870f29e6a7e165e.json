@@ -4,10 +4,10 @@
   "product": "qh.music.visualizer",
   "machine": "3D49-D32E-1FDF-0C0F-DDF7-6C9A-E142-2FDD",
   "customer": "Kiên",
-  "plan": "1m",
-  "issued": 1795257376,
-  "expires": 1797849376,
-  "id": "de515c80-47af-42de-a6ed-162b400f58fb"
+  "plan": "forever",
+  "issued": 1798028650,
+  "expires": null,
+  "id": "9dc8f8f9-722a-464c-b006-f2054c7ee35a"
  },
- "signature": "yQPNvGLuTCCdTQnLQIUe83yXr7rnDeGuDijjjc4x7oR+zCJjfcbaZqYNdSyzuXRDTAjUox7D1cvpEwhxPW8JDw=="
+ "signature": "ozmPxnA606RcKeuvGRO9SE2MIG4MAIGccSZdCDK2m58HOWdWi8dmJGmfRMbS0aDNBNJOwXNnGTLJw0d//D6kCg=="
 }
